@@ -12,7 +12,6 @@ export default defineConfig([
     // so we exclude non-essential files.
     ignores: [
       'examples/**/*',
-      'packages/next/.storybook/**/*',
       'test/**/*',
       '**/*.d.ts',
       'turbopack/**/*',
